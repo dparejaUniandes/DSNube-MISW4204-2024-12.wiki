@@ -11,4 +11,4 @@
 <img width="929" alt="image" src="https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/142551793/ada7b6d5-ae79-4fe1-936f-cee421260742">
 
 ## Diagrama de despliegue
-<img width="1392" alt="image" src="https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/142551793/5572cf07-55d8-43c4-9849-553d65f8e427">
+<img width="1371" alt="image" src="https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/142551793/fec487e9-d91a-4b1f-84b2-5af17b755d5c">
