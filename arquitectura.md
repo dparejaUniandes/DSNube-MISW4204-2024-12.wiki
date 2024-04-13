@@ -1,7 +1,7 @@
 # Arquitectura
 
 ## Diagrama de contexto
-![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/142934101/a12e9d30-af2b-412e-bf67-2838da2397a2)
+![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/142934101/f66fd664-08b7-43e1-b75f-6f7f16b0c5ad)
 
 ## Diagrama de dominio
 ![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/142934101/a12e9d30-af2b-412e-bf67-2838da2397a2)
