@@ -4,7 +4,7 @@
 ![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/142934101/a12e9d30-af2b-412e-bf67-2838da2397a2)
 
 ## Diagrama de dominio
-![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/142551793/642f1a47-2205-487a-89c8-6322052f042a)
+![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/142934101/a12e9d30-af2b-412e-bf67-2838da2397a2)
 
 ## Diagrama de componentes
 <img width="929" alt="image" src="https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/142551793/ada7b6d5-ae79-4fe1-936f-cee421260742">
