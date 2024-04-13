@@ -1,3 +1,3 @@
 # Semana 1
 * [Flujo de trabajo GitFlow](flujo-gitflow)
-* [Documento de arquitectura](arquitectura)
+* [“E1-Arquitectura de la aplicación](arquitectura)
