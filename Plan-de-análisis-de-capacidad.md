@@ -1,3 +1,19 @@
+## Objetivo
+
+* Realizar pruebas de carga con el fin de medir la capacidad de procesamiento, tiempos de respuesta y utilización de recursos cuando se emiten peticiones con diferentes cargas de trabajo, con el fin de comprender cómo la aplicación web y su infraestructura responden a diversos volúmenes de usuarios. 
+
+## Descripción
+
+Para FPV Enthusiast Tour – IDRL es esencial que los pilotos de drones puedan realizar diferentes operaciones que les permita dar a conocer sus habilidades y poder competir en un escenario internacional, para esto, una de las funcionalidades fundamentales que debe prestar la plataforma es permitir la carga de vídeos de los competidores para que posteriormente de forma asíncrona sean procesados, este procesamiento es una tarea pesada, por lo que resulta indispensable someter a la aplicación a diferentes cargas de trabajo con el fin de determinar si variando las cargas de trabajo la aplicación continúa respondiendo rápidamente y poder determinar cuál es el volumen de usuarios que puede atender la aplicación con la infraestructura que se va a aprovisionar. 
+
+Al ir incrementando las cargas de trabajo, se espera que: 
+
+* Inicialmente, la relación tienda a ser lineal con baja carga 
+
+* A medida que la carga aumenta, se produzca un comportamiento no-lineal. 
+
+* El tiempo de respuesta crezca a razón de la cantidad de procesos en cola y, como consecuencia, se aminore la capacidad de procesamiento y se afecta la experiencia de usuario. 
+
 ### ¿Cuál es el entorno de pruebas?
 
 Para la correcta ejecución del proyecto, se plantea la ejecución de las siguientes herramientas y servicios: 
