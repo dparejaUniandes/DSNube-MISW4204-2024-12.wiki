@@ -90,3 +90,33 @@ Teniendo en cuenta lo anterior, se pretende realizar cargas de 1000 solicitudes 
 * Enviar cargas concurrentes de 100 peticiones, en esta prueba se espera que la aplicación no pueda procesar la totalidad de las peticiones. 
 
 Si uno de los casos de prueba anterior genera fallos en la aplicación o la denegación de servicios a algunas peticiones, se realizarán tres iteraciones con el fin de cerciorarnos que para x peticiones nuestra aplicación ya no empieza a responder de la mejor manera. 
+
+Subir un vídeo y procesar el vídeo son **dos escenarios clave** que están estrechamente relacionados según la arquitectura que proponemos como equipo, ya que, al subir un vídeo, este se encola y un worker en seguida lo toma para su procesamiento, dicho esto, los datos y la cantidad de peticiones serán iguales para en ambos escenarios, sin embargo, **Apache benchmark** resultará de gran importancia solo para el **primer escenario, subir un vídeo** ya que nos permitirá conocer la cantidad de peticiones por segundo, el tiempo promedio en atender un grupo de peticiones concurrentes y el tiempo promedio en atender una petición. Para el **segundo escenario que es el procesamiento del vídeo**, no es posible acceder directamente ya que es el sistema de colas el encargado de suministrar los mensajes al worker, por lo que dadas las características de la herramienta Apache benchmark no podríamos medir los resultados con dicha herramienta, entonces se plantea que cada vez que un worker inicie y finalice la tarea de procesar un vídeo, **se almacenen los tiempo de inicio y fin en un archivo de log** para medir cuánto tarda en procesar un vídeo, este registro también nos permitirá conocer cuántos vídeos se procesan en un minuto. 
+
+Para graficar los resultados arrojados por Apache benchmark, utilizaremos la herramienta Gnuplot con el fin de graficar fácilmente los resultados.  
+
+Para medir la métrica de utilización, utilizaremos un servicio para el monitoreo del rendimiento de las aplicaciones (APM) con el fin de medir la utilización en recursos como CPU, memoria y disco. En GCP con el servicio Cloud Monitoring se configurará 3 paneles con el fin de medir la utilización en CPU, memoria y disco. 
+
+* [Cloud Monitoring](https://cloud.google.com/monitoring/?hl=es_419) 
+
+### ¿Cuáles son los parámetros de configuración? 
+
+Para lograr que la aplicación Flask en Python pueda recibir correctamente las peticiones con el despliegue en la nube de GCP, se debe considerar la instalación de la herramienta Gunicorn, esta herramienta la podemos integrar como se especifica en la documentación de GCP: 
+
+* [Gunicorn GCP](https://cloud.google.com/run/docs/quickstarts/build-and-deploy/python?hl=es-419) 
+
+En la sección de donde identificamos el entorno de pruebas, se menciona las características que debe poseer la máquina virtual, por lo que esta configuración se realizará directamente desde la interfaz gráfica provista por GCP para la gestión de servicios. 
+
+* [Creación máquina virtual GCP](https://cloud.google.com/compute/docs/instances/create-start-instance?hl=es-419) 
+
+Se hará uso de la herramienta Apache Benchmark para la obtención de métricas de capacidad de procesamiento y tiempo de respuesta, se siguen las instrucciones brindadas en el curso. 
+
+* [Apache Benchmark](https://misovirtual.virtual.uniandes.edu.co/codelabs/tutorial-analisis-capacidad/index.html?index=..%2F..software-en-la-nube#6) 
+
+Realizaremos las gráficas de los resultados arrojados por Apache Benchmark con Gnuplot, nos basaremos en las instrucciones que el curso nos suministra para tal fin. 
+
+* [Gnuplot](https://misovirtual.virtual.uniandes.edu.co/codelabs/tutorial-analisis-capacidad/index.html?index=..%2F..software-en-la-nube#8) 
+
+Para estar al tanto de las métricas de utilización, optaremos por utilizar el servicio de Cloud Monitoring de GCP, por lo cual necesitamos considerar la creación de paneles para la medición de memoria, CPU y disco. 
+
+*[Paneles Cloud Monitoring GCP](https://cloud.google.com/monitoring/dashboards?hl=es-419)
