@@ -119,4 +119,4 @@ Realizaremos las gráficas de los resultados arrojados por Apache Benchmark con 
 
 Para estar al tanto de las métricas de utilización, optaremos por utilizar el servicio de Cloud Monitoring de GCP, por lo cual necesitamos considerar la creación de paneles para la medición de memoria, CPU y disco. 
 
-*[Paneles Cloud Monitoring GCP](https://cloud.google.com/monitoring/dashboards?hl=es-419)
+* [Paneles Cloud Monitoring GCP](https://cloud.google.com/monitoring/dashboards?hl=es-419)
