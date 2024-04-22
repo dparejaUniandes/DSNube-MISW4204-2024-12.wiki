@@ -4,3 +4,6 @@
 * [E1-Plan de análisis de capacidad](Plan-de-analisis-de-capacidad)
 * [Vídeo entrega 1](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EUzdixcmA9BIu0__kCOImeoBJra2VezprEbV2thNGWacNA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=m8iSDq)
 * [Colección en postman con los endpoints desarrollados para la primera entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EQJBFJtJqfdNsa4wWAs9j-0BWr6UYTxA2RbNfQES8eRjkQ?e=ZQOZto)
+
+# Semana 3
+* [E2-G12-Arquitectura de la aplicación](arquitectura-entrega-2)
