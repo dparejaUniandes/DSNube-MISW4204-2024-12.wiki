@@ -41,4 +41,4 @@ Se realizaron pruebas de carga utilizando Apache Benchmark para una aplicación 
 - Los tiempos por solicitud son extremadamente altos, llegando a 39966.703 ms con 100 solicitudes concurrentes.
 - La tasa de transferencia es muy baja, con un máximo de 2.90 Kbytes/sec.
 
-![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/6401129/0a4c277a-8234-42d3-863d-eb64c3c8a0fe)
+![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/6401129/2452d890-48cc-420a-8f9e-c75b313782bd)
