@@ -42,3 +42,15 @@ Se realizaron pruebas de carga utilizando Apache Benchmark para una aplicación 
 - La tasa de transferencia es muy baja, con un máximo de 2.90 Kbytes/sec.
 
 ![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/6401129/2452d890-48cc-420a-8f9e-c75b313782bd)
+
+## Conclusiones
+
+Es importante tener en cuenta que el rendimiento en el entorno local (v1) era previsiblemente más rápido que en la nube (v2) debido a la ausencia de problemas de latencia. Sin embargo, el rendimiento de la v2 desplegada en instancias de GCP utilizando NFS es significativamente inferior en todas las áreas probadas, con tiempos de respuesta excesivamente largos y tasas de transferencia muy bajas.
+
+Una posible área de mejora es la configuración y optimización de NFS, ya que puede ser un cuello de botella en el rendimiento de la aplicación en la nube, podria utilizarse una estrategia/tecnologia tipo CDN que puede tener impacto positivo tanto en la carga como en la descarga de los videos.
+
+Además, es importante destacar que se experimentaron problemas al realizar las peticiones a la aplicación en la nube durante las pruebas de carga. Estos problemas deben ser identificados y resueltos para garantizar la estabilidad y el rendimiento de la aplicación en el entorno en la nube.
+
+
+
+
