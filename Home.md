@@ -7,4 +7,4 @@
 
 # Semana 3
 * [E2-G12-Arquitectura de la aplicación](arquitectura-entrega-2)
-* [Colección en postman con los endpoints desarrollados para la primera entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EQJBFJtJqfdNsa4wWAs9j-0BWr6UYTxA2RbNfQES8eRjkQ?e=ZQOZto)
+* [Colección en postman con los endpoints desarrollados para la tercera entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EQJBFJtJqfdNsa4wWAs9j-0BWr6UYTxA2RbNfQES8eRjkQ?e=ZQOZto)
