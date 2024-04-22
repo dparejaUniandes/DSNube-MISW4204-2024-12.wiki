@@ -7,5 +7,5 @@
 
 # Semana 3
 * [E2-G12-Arquitectura de la aplicación](arquitectura-entrega-2)
-* [Colección en postman con los endpoints desarrollados para la tercera entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EYc8ILaRehpMpGP_qUt9j3sBD27EmUcehc3XllkY-DNlWw?e=FXRdvh)
+* [Colección en postman con los endpoints desarrollados para la tercera entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EV_7yhCNA69EmZiItuow_D4B6SLiVUGGQGSBWwvY_mSkqA?e=oxpr1a)
 * [Pruebas de estrés](prueba-de-estres)
