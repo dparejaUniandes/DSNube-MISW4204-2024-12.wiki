@@ -1,3 +1,27 @@
+### ¿Cuál es el entorno de pruebas?
+
+Para la correcta ejecución del proyecto, se plantea la ejecución de las siguientes herramientas y servicios: 
+
+El equipo optó por la utilización de instancias en Google Cloud Plataform (GCP) para desplegar las aplicaciones, utilizando templates de las instancias ya creadas para crear grupos de autoscaling e implementando balanceadores de carga para repartir el consumo entre las instancias, se elimino el servidor NFS y se recurrio a implementar el servicio de Cloud Storage de GCP, esto significa que las instancias finales fueron Webserver y Worker.
+
+* [Celery - Workers](https://docs.celeryq.dev/en/latest/userguide/configuration.html#worker-prefetch-multiplier) 
+
+En base a la documentación oficial de Google Cloud Platform, el equipo piensa seleccionar una máquina virtual con las siguientes características: 
+
+* Referencia [Serie de máquina E2](https://cloud.google.com/compute/docs/general-purpose-machines?hl=es-419#e2-shared-core) 
+
+Características máquina virtual: 
+
+**Nombre:** E2 
+
+**Región:** us-central1 (lowa) 
+
+**Tipo de máquina:** e2-small (Número de CPUs = 2, Memoria = 2GB) 
+
+**Sistema operativo:** Ubuntu Server 
+
+Para la ejecución de las pruebas de carga, se lanzarán peticiones desde local con Apache Benchmarks, es decir, desde la computadora personal de cada miembro del equipo hacia la máquina virtual creada en GCP.
+
 ### Factores a considerar:
 
 1. Escalabilidad: GCP ofrece servicios de autoscaling y balanceo de carga que permiten que la aplicación se adapte automáticamente a las fluctuaciones en la demanda. Esto significa que la capacidad puede ajustarse dinámicamente según las necesidades, lo que brinda flexibilidad y eficiencia en el uso de recursos.
