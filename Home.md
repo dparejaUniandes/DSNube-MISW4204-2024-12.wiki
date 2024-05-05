@@ -14,7 +14,7 @@
 
 # Semana 4 - Semana 5
 * [E3-G12-Arquitectura de la aplicación](arquitectura-entrega-3)
-* [Colección en postman con los endpoints desarrollados para la tercera entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EV0R89pQ7yNHrDJv4NdmMckBmt02VDC2lPd4pE5lUof1ow?e=IIeOqs)
+* [Colección en postman con los endpoints desarrollados para la tercera entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/ESucOuH1qchBntVEEaQHvMYBnYe3KC7TJxPoE8hhyd-MJA?e=rWahKl)
 * [E3-G12-Análisis de capacidad](Plan-de-analisis-de-capacidad-entrega-3)
 * [Pruebas de estrés](prueba-de-estres-entrega-3)
 * [Vídeo entrega 3](https://uniandes-my.sharepoint.com/:v:/g/personal/d_pareja_uniandes_edu_co/EQB-Q7_Txb5Cuxzpv_Av3GQBDPMnsvlqBwloDAI5lgvAPw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=3afe7p)
