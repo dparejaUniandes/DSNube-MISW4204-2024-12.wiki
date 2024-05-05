@@ -7,7 +7,7 @@
 ![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/6401129/d0d0d373-de88-499e-bce9-e618efc8bd10)
 
 ### Análisis de capacidad:
-Basándonos en los resultados de las pruebas de estrés, podemos hacer las siguientes observaciones sobre la capacidad de la "v2" en GCP:
+Basándonos en [los resultados de las pruebas de estrés](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/wiki/prueba-de-estres-entrega-3), podemos hacer las siguientes observaciones sobre la capacidad de la "v2" en GCP:
 
 * La aplicación puede manejar una carga de trabajo sostenida de alrededor de 9 solicitudes por segundo para la carga de video, el inicio de sesión y el registro. Esto proporciona una base para estimar la capacidad máxima de la aplicación.
 * Gracias a las capacidades de autoscaling y balanceo de carga de GCP, la aplicación puede escalar automáticamente para manejar picos de tráfico y garantizar un rendimiento consistente. Esto permite que la aplicación se adapte a las fluctuaciones en la demanda sin comprometer la calidad del servicio.
