@@ -7,7 +7,7 @@
 
 # Semana 3
 * [E2-G12-Arquitectura de la aplicación](arquitectura-entrega-2)
-* [Colección en postman con los endpoints desarrollados para la segundo entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EV_7yhCNA69EmZiItuow_D4B6SLiVUGGQGSBWwvY_mSkqA?e=oxpr1a)
+* [Colección en postman con los endpoints desarrollados para la segunda entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EV_7yhCNA69EmZiItuow_D4B6SLiVUGGQGSBWwvY_mSkqA?e=oxpr1a)
 * [E2-G12-Análisis de capacidad](Plan-de-analisis-de-capacidad-refinado)
 * [Pruebas de estrés](prueba-de-estres)
 * [Vídeo entrega 2](https://uniandes-my.sharepoint.com/:v:/g/personal/d_pareja_uniandes_edu_co/EQB-Q7_Txb5Cuxzpv_Av3GQBDPMnsvlqBwloDAI5lgvAPw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=3afe7p)
