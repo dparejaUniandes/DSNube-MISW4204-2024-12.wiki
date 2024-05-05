@@ -17,4 +17,4 @@
 * [Colección en postman con los endpoints desarrollados para la tercera entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/ESucOuH1qchBntVEEaQHvMYBnYe3KC7TJxPoE8hhyd-MJA?e=rWahKl)
 * [E3-G12-Análisis de capacidad](Plan-de-analisis-de-capacidad-entrega-3)
 * [Pruebas de estrés](prueba-de-estres-entrega-3)
-* [Vídeo entrega 3](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EVuQCcP89WBJoG3iAKlDyCMBj7JHMv6UAY3LnZ9SIgHWtQ)
+* [Vídeo entrega 3](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EVuQCcP89WBJoG3iAKlDyCMBj7JHMv6UAY3LnZ9SIgHWtQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=qlICJJ)
