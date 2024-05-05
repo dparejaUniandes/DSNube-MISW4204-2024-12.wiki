@@ -22,6 +22,15 @@ Características máquina virtual:
 
 Para la ejecución de las pruebas de carga, se lanzarán peticiones desde local con Apache Benchmarks, es decir, desde la computadora personal de cada miembro del equipo hacia la máquina virtual creada en GCP.
 
+Teniendo en cuenta lo anterior, se pretende realizar cargas de hasta 400 solicitudes distribuidas de la siguiente manera: 
+
+* Inicialmente se envían cargas concurrentes de 10 peticiones, las cuales no deberían generar dificultades a la aplicación.
+* Enviar cargas concurrentes de 50 peticiones, en donde se espera que algunos vídeos no se procesen pasado 1 minuto de procesamiento.
+* Enviar cargas concurrentes de 100 peticiones, en esta prueba se espera que la aplicación no pueda procesar la totalidad de las peticiones. 
+* Enviar cargas concurrentes de 200 peticiones, en esta prueba se espera que la aplicación no pueda procesar la totalidad de las peticiones. 
+* Enviar cargas concurrentes de 300 peticiones, en esta prueba se espera que la aplicación no pueda procesar la totalidad de las peticiones. 
+* Enviar cargas concurrentes de 400 peticiones, en esta prueba se espera que la aplicación no pueda procesar la totalidad de las peticiones.  
+
 ### Factores a considerar:
 
 1. Escalabilidad: GCP ofrece servicios de autoscaling y balanceo de carga que permiten que la aplicación se adapte automáticamente a las fluctuaciones en la demanda. Esto significa que la capacidad puede ajustarse dinámicamente según las necesidades, lo que brinda flexibilidad y eficiencia en el uso de recursos.
