@@ -22,21 +22,3 @@ Disponible: https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/blob/main
 1. Carga de video: La tasa de solicitudes por segundo se mantiene estable alrededor de 9 solicitudes por segundo, con un tiempo por solicitud que aumenta a medida que se incrementa la carga.
 1. Inicio de sesión: La tasa de solicitudes por segundo se mantiene estable alrededor de 9 solicitudes por segundo, con un tiempo por solicitud que aumenta gradualmente con el aumento de la carga.
 1. Registro: La tasa de solicitudes por segundo se mantiene estable alrededor de 8-9 solicitudes por segundo, con un tiempo por solicitud que aumenta a medida que se incrementa la carga.
-
-### Factores a considerar:
-
-1. Escalabilidad: GCP ofrece servicios de autoscaling y balanceo de carga que permiten que la aplicación se adapte automáticamente a las fluctuaciones en la demanda. Esto significa que la capacidad puede ajustarse dinámicamente según las necesidades, lo que brinda flexibilidad y eficiencia en el uso de recursos.
-1. Almacenamiento: Al utilizar Google Cloud Storage para almacenar los videos, se aprovecha la escalabilidad y durabilidad del almacenamiento en la nube. Esto permite manejar grandes volúmenes de datos y garantiza la disponibilidad de los videos para los usuarios.
-1. Tolerancia a fallos: GCP ofrece características de alta disponibilidad y redundancia, lo que significa que la aplicación puede seguir funcionando incluso si ocurren fallos en algunos componentes. Esto es crucial para garantizar la continuidad del servicio y evitar interrupciones para los usuarios.
-
-![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/6401129/d0d0d373-de88-499e-bce9-e618efc8bd10)
-
-### Análisis de capacidad:
-Basándonos en los resultados de las pruebas de estrés, podemos hacer las siguientes observaciones sobre la capacidad de la "v2" en GCP:
-
-* La aplicación puede manejar una carga de trabajo sostenida de alrededor de 9 solicitudes por segundo para la carga de video, el inicio de sesión y el registro. Esto proporciona una base para estimar la capacidad máxima de la aplicación.
-* Gracias a las capacidades de autoscaling y balanceo de carga de GCP, la aplicación puede escalar automáticamente para manejar picos de tráfico y garantizar un rendimiento consistente. Esto permite que la aplicación se adapte a las fluctuaciones en la demanda sin comprometer la calidad del servicio.
-* Aunque el rendimiento es aceptable, hay oportunidades para optimizarlo y mejorar los tiempos de respuesta, especialmente a medida que aumenta la carga. Se pueden explorar técnicas de optimización a nivel de implementación tecnica.
-
-## Conclusiones
-Como conclusión podemos decir que la v2, con su arquitectura mejorada que incluye autoscaling, balanceo de carga y almacenamiento en la nube, muestra una mayor estabilidad y consistencia en el manejo de cargas crecientes, aunque con cierta sobrecarga adicional en términos de tiempo por solicitud. Es fundamental considerar que la escalabilidad, la capacidad de manejar cargas variables y la tolerancia a fallos son aspectos críticos en un entorno de producción en la nube. La v2 parece estar mejor equipada para abordar estos desafíos, lo que la convierte en una opción más adecuada para un sistema en producción.
