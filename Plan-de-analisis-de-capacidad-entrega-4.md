@@ -1,4 +1,4 @@
-# Plan de Análisis de Capacidad - FPV Enthusiast Tour
+# Plan de Análisis de Capacidad
 
 ## Objetivo
 
