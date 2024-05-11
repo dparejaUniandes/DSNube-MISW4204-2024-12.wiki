@@ -18,3 +18,6 @@
 * [E3-G12-Análisis de capacidad](Plan-de-analisis-de-capacidad-entrega-3)
 * [Pruebas de estrés](prueba-de-estres-entrega-3)
 * [Vídeo entrega 3](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EVuQCcP89WBJoG3iAKlDyCMBj7JHMv6UAY3LnZ9SIgHWtQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=qlICJJ)
+
+# Semana 6
+* [E4-G12-Arquitectura de la aplicación](arquitectura-entrega-4)
