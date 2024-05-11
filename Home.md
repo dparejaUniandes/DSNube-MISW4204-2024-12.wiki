@@ -22,3 +22,5 @@
 # Semana 6
 * [E4-G12-Arquitectura de la aplicación](arquitectura-entrega-4)
 * [Colección de postman con los endpoints para la cuarta entrega](postman-entrega-4)
+* [E4-G12-Análisis de capacidad](Plan-de-analisis-de-capacidad-entrega-4)
+* [Pruebas de estrés](prueba-de-estres-entrega-4)
