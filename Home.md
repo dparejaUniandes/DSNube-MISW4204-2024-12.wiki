@@ -24,3 +24,4 @@
 * [Colección de postman con los endpoints para la cuarta entrega](postman-entrega-4)
 * [E4-G12-Análisis de capacidad](Plan-de-analisis-de-capacidad-entrega-4)
 * [Pruebas de estrés](pruebas-de-estres-entrega-4)
+* [Vídeo entrega 4](https://uniandes-my.sharepoint.com/:v:/g/personal/d_pareja_uniandes_edu_co/ESNZ_I4Ns21LidjfFQs19GMB6TdwZILwDzTxu1d1FtiS5Q?e=YD8QQWf)
