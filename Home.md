@@ -28,3 +28,4 @@
 
 # Semana 7 y 8
 * [E5-G12-Arquitectura de la aplicación](arquitectura-entrega-5)
+* [Colección de postman con los endpoints para la quinta entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EamWkK5ygVhDsEO0ZzwPIGsBdi8JBs0qu4WtGQnDlj3pnw?e=hMlfp6)
