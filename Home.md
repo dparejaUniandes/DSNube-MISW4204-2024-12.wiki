@@ -25,3 +25,6 @@
 * [E4-G12-Análisis de capacidad](Plan-de-analisis-de-capacidad-entrega-4)
 * [Pruebas de estrés](pruebas-de-estres-entrega-4)
 * [Vídeo entrega 4](https://uniandes-my.sharepoint.com/:v:/g/personal/d_pareja_uniandes_edu_co/ESNZ_I4Ns21LidjfFQs19GMB6TdwZILwDzTxu1d1FtiS5Q?e=YD8QQWf)
+
+# Semana 7 y 8
+* [E5-G12-Arquitectura de la aplicación](arquitectura-entrega-5)
