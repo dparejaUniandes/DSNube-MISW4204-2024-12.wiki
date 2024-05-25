@@ -3,7 +3,7 @@
 Antes de analizar los resultados, es importante comentar que la anterior herramienta se vio limitada al momento de trabajar con el certificado SSL, el cual por defecto lo agrega GCP. Por consiguiente, como equipo tomamos la opción de cambiar la herramienta, experimentando con JMeter.
 
 ![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/6401129/d338b030-c3e7-49ea-ba97-9638432b0c4b)
-Imagen 1. Nueva implementación en tester con JMeter.
+Imagen 1. Nueva implementación del tester con JMeter.
 
 ## Observaciones sobre el ajuste en el tester:
 * Se migró de Apache Benchmark (AB) a JMeter debido a las limitaciones de AB para manejar correctamente el certificado SSL proporcionado por GCP.
