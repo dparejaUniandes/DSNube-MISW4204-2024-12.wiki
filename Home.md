@@ -31,3 +31,4 @@
 * [Colección de postman con los endpoints para la quinta entrega](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EamWkK5ygVhDsEO0ZzwPIGsBdi8JBs0qu4WtGQnDlj3pnw?e=hMlfp6)
 * [E5-G12-Análisis de capacidad](Plan-de-analisis-de-capacidad-entrega-5)
 * [Pruebas de estrés](pruebas-de-estres-entrega-5)
+* [Vídeo entrega 5](https://uniandes-my.sharepoint.com/:v:/g/personal/d_pareja_uniandes_edu_co/EQl-emLirtRCrn7GELmVImcBJmKwx3Pn8L5J7u5RPLcEvA?e=t54ZRz)
