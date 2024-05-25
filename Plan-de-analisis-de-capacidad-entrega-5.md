@@ -16,7 +16,6 @@ Las pruebas simularán cargas de trabajo realistas con diferentes niveles de con
 Para las pruebas de carga, se busca evaluar tres aspectos:
 
 * El rendimiento para el procesamiento de archivos en estado uploaded debe ser de 30 archivos por minuto.
-* Se debe aprovechar al máximo los recursos disponibles del sistema, utilizando las dos CPU y memoria en un 90%.
 * El procesamiento de los vídeos debe poderse realizar el 99% de las veces.
 
 ### Escenarios de prueba
