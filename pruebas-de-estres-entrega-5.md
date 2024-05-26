@@ -17,10 +17,20 @@ Imagen 1. Nueva implementación del tester con JMeter.
 Imagen 2. Graficos comparativos versión 1 (anterior) y versión 2 (nueva implementación) de resultados generados por JMeter.
 
 ### **Carga de Video:**
+* Se observa una mejora significativa en el rendimiento de carga de video en comparación con la versión anterior. La tasa de solicitudes por segundo aumentó considerablemente, pasando de un rango de 0.35 a 0.40 a un rango de 8.12 a 298.92.
+* Los tiempos de respuesta se mantienen relativamente estables, con un ligero aumento a medida que se incrementa la concurrencia, pero aún así son mucho menores en comparación con la versión anterior.
 
 ### **Inicio de Sesión:**
+* Los tiempos de respuesta se mantuvieron consistentemente bajos, con un leve incremento a medida que aumentaba la concurrencia, pero manteniéndo se por debajo de los 130 ms incluso con altas cargas de trabajo.
+* La capacidad de manejar altos niveles de concurrencia sin degradación del rendimiento indica una mejora en la escalabilidad de este endpoint.
 
 ### **Registro:**
 
-![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/6401129/9935ed76-510f-42dc-adae-bba21d266c32)
-Imagen 3. Grafico de mensajes para el procesamiento de los videos.
+* Los tiempos de respuesta se mantuvieron relativamente bajos, con un leve aumento a medida que se incrementaba la concurrencia, pero manteniéndose por debajo de los 300 ms incluso con altas cargas de trabajo.
+* La aplicación ahora es capaz de manejar un mayor número de solicitudes concurrentes de registro sin experimentar degradación significativa en el rendimiento.
+
+# Conclusiones
+
+* La migración de la aplicación a la nueva arquitectura en GCP utilizando servicios como Cloud Run, Cloud SQL, Cloud Storage y Cloud Pub/Sub ha resultado en mejoras significativas en el rendimiento y la escalabilidad.
+* El endpoint de carga de video, que anteriormente era el más crítico en términos de rendimiento, ahora es capaz de manejar cargas de trabajo mucho más altas sin experimentar errores.
+* Los endpoints de inicio de sesión y registro también muestran una mejora en el rendimiento, con tasas de solicitudes por segundo más altas y tiempos de respuesta bajos, incluso con altos niveles de concurrencia.
