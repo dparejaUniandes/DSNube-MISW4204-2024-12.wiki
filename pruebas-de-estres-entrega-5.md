@@ -12,7 +12,7 @@ Imagen 1. Nueva implementación del tester con JMeter.
 
 ## Análisis de los resultados por endpoint:
 
-![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/6401129/258c6b05-8b17-4b02-957c-699056dccfc9)
+![image](https://github.com/dparejaUniandes/DSNube-MISW4204-2024-12/assets/6401129/ee50a916-a77d-4459-b75a-62175a87b127)
 
 Imagen 2. Graficos comparativos versión 1 (anterior) y versión 2 (nueva implementación) de resultados generados por JMeter.
 
